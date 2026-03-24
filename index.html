@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="calc.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Calculator</title>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="part1">
+        <input type="text" id="result" placeholder="0">
+        <i class="fa-solid fa-delete-left" onclick="backspace()"></i>
+    </div>
+
+    <div class="his">
+        <h2>HISTORY</h2>
+    </div>
+
+    <div class="part2">
+        <button onclick="white1()">C</button>
+        <button class="white">( )</button>
+       <button onclick="append('%')">%</button>
+        <button class="white" onclick="append('/')">/</button>
+        <button onclick="append('7')">7</button>
+        <button onclick="append('8')">8</button>
+       <button onclick="append('9')">9</button>
+        <button onclick="append('*')">*</button>
+        <button onclick="append('4')">4</button>
+        <button onclick="append('5')">5</button>
+       <button onclick="append('6')">6</button>
+        <button onclick="append('-')">-</button>
+       <button onclick="append('1')">1</button>
+        <button onclick="append('2')">2</button>
+       <button onclick="append('3')">3</button>
+        <button onclick="append('+')">+</button>
+        <button onclick="append('-')">+/-</button>
+       <button onclick="append('0')">0</button>
+        <button onclick="append('.')">.</button>
+        <button class="white2" onclick="calculate()">=</button>
+    </div>
+
+</div>
+
+<script src="calcu.js"></script>
+</body>
+</html>
